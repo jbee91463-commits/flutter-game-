@@ -1,6 +1,6 @@
-# tic_tac_toe
+# flutter-game-
 
-A new Flutter project.
+A Flutter tic-tac-toe game project.
 
 ## Getting Started
 
