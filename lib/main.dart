@@ -131,11 +131,11 @@ class _GamePageState extends State<GamePage> {
                 margin: const EdgeInsets.symmetric(horizontal: 20),
                 padding: const EdgeInsets.all(10),
                 decoration: BoxDecoration(
-                  color: Colors.white.withOpacity(0.05),
+                  color: Colors.white.withValues(alpha: 0.05),
                   borderRadius: BorderRadius.circular(20),
                   boxShadow: [
                      BoxShadow(
-                      color: Colors.black.withOpacity(0.2),
+                      color: Colors.black.withValues(alpha: 0.2),
                       blurRadius: 10,
                       offset: const Offset(0, 5),
                     ),
@@ -184,15 +184,15 @@ class _GamePageState extends State<GamePage> {
       duration: const Duration(milliseconds: 300),
       padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
       decoration: BoxDecoration(
-        color: isActive ? Colors.white.withOpacity(0.1) : Colors.transparent,
+        color: isActive ? Colors.white.withValues(alpha: 0.1) : Colors.transparent,
         borderRadius: BorderRadius.circular(15),
         border: Border.all(
-          color: isActive ? const Color(0xFFE94560) : Colors.grey.withOpacity(0.3),
+          color: isActive ? const Color(0xFFE94560) : Colors.grey.withValues(alpha: 0.3),
           width: 2,
         ),
         boxShadow: isActive ? [
           BoxShadow(
-            color: const Color(0xFFE94560).withOpacity(0.4),
+            color: const Color(0xFFE94560).withValues(alpha: 0.4),
             blurRadius: 10,
             spreadRadius: 2,
           )
@@ -229,7 +229,7 @@ class _GamePageState extends State<GamePage> {
         duration: const Duration(milliseconds: 200),
         decoration: BoxDecoration(
           color: board[index] == ''
-              ? Colors.white.withOpacity(0.05)
+              ? Colors.white.withValues(alpha: 0.05)
               : board[index] == 'X'
                   ? const Color(0xFF0F3460) // Dark Blue for X
                   : const Color(0xFF533483), // Purple for O
@@ -238,8 +238,8 @@ class _GamePageState extends State<GamePage> {
             if (board[index] != '')
               BoxShadow(
                 color: board[index] == 'X'
-                    ? Colors.blue.withOpacity(0.3)
-                    : Colors.purple.withOpacity(0.3),
+                    ? Colors.blue.withValues(alpha: 0.3)
+                    : Colors.purple.withValues(alpha: 0.3),
                 blurRadius: 8,
                 spreadRadius: 1,
               ),
@@ -265,8 +265,8 @@ class _GamePageState extends State<GamePage> {
                           shadows: [
                             Shadow(
                               color: board[index] == 'X'
-                                  ? const Color(0xFF4CC9F0).withOpacity(0.5)
-                                  : const Color(0xFFF72585).withOpacity(0.5),
+                                  ? const Color(0xFF4CC9F0).withValues(alpha: 0.5)
+                                  : const Color(0xFFF72585).withValues(alpha: 0.5),
                               blurRadius: 10,
                             ),
                           ],
